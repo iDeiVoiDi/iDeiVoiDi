@@ -32,8 +32,7 @@
 | HabBOT | finished | A bot for the Habbo market which sends a message to disc or telegram |
 | Genetic Algorithm | finished | Algorithm for finding a word |
 | Car Neural Network | finished | A neural network that drives a car |
-| Kyro Particles | waiting | Particles with small neural networks |
-| Mod Minecraft | paused | Trying to create a mod in minecraft |
+| Kyro App | working | Particles with small neural networks |
 | Hyprland desktop | finished | custom Wayland/Hyprland setup on Debian — Waybar + EWW widgets built from scratch |
 
 ---
