@@ -9,7 +9,7 @@
 - comfortable with Python | learning Java SQLite and C++
 - studying HTML CSS and JS
 - into Linux, systems, and building things from scratch instead of using black-box tools
-- I am currently trying to start with more serious projects
+- very interested in neural networks and with projects in Torch
 - Languages: Spanish; Learning English
 
 ---
@@ -32,6 +32,7 @@
 | HabBOT | finished | A bot for the Habbo market which sends a message to disc or telegram |
 | Genetic Algorithm | finished | Algorithm for finding a word |
 | Car Neural Network | finished | A neural network that drives a car |
+| Numbers Neural Network | finished | A neural network that guess the number drawn |
 | Kyro App | working | Particles with small neural networks |
 | Hyprland desktop | finished | custom Wayland/Hyprland setup on Debian — Waybar + EWW widgets built from scratch |
 
